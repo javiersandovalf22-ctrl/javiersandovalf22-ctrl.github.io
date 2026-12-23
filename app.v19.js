@@ -88,6 +88,22 @@ window.SCENES = {"ht-valla": {"frames": ["ht-valla-1.webp"], "rect": [25.31, 34.
       ]
     },
     {
+      id: 'vaseline', brand: 'Vaseline', name: 'Vaseline', line: 'Para las resecas que deja la fiesta.',
+      tags: 'Navidad · Video caso · Print · OOH',
+      cover: { video: V('vas-loop'), img: I('vas-envolver') },
+      intro: [
+        'En Navidad todos hablan de la resaca de la fiesta, pero nadie habla de la de las manos. Lavar platos, cocinar para todos y envolver regalos también deja huella.',
+        'Para Vaseline convertimos ese cansancio en un reconocimiento a quienes hacen posible la Navidad, con fotografía de manos en plena escena y una línea gráfica azul y blanca con detalles navideños.'
+      ],
+      meta: [['Cliente', 'Vaseline'], ROLE, AG],
+      hero: { t: 'video', src: V('vas-caso'), poster: I('vas-envolver'), sound: true },
+      blocks: [
+        { t: 'img', src: 'vas-envolver' },
+        { t: 'img', src: 'vas-cocina' },
+        { t: 'img', src: 'vas-platos' }
+      ]
+    },
+    {
       id: 'economia', brand: 'BAC', name: 'EconoMía', line: 'Hoy disfrutas. Después lo logras.',
       tags: 'Lanzamiento · Spot · OOH · Digital',
       cover: { video: V('ec-spot'), img: I('ec-bac12314') },
@@ -285,6 +301,9 @@ window.SCENES = {"ht-valla": {"frames": ["ht-valla-1.webp"], "rect": [25.31, 34.
       'El Salvador’s nature speaks through seven foundations that work every day to protect it. For Yo Me Uno, BAC’s cause platform, we gave them that voice.',
       'We produced a micro-documentary about each organization and had them compete on yomeuno.com: the most-viewed video won $5,000 and the foundation with the most donations won $10,000.'],
       stats: [['x28', 'growth in donations'], ['+1.3M', 'organic video views']] },
+    'vaseline': { line: 'For the dryness the party leaves behind.', tags: 'Christmas · Case video · Print · OOH', intro: [
+      'At Christmas everyone talks about the party hangover, but nobody talks about the one your hands get. Washing dishes, cooking for everyone and wrapping gifts leave their mark too.',
+      'For Vaseline we turned that fatigue into a tribute to the people who make Christmas happen, with photography of hands in the middle of the action and a blue-and-white graphic line with holiday details.'] },
     'economia': { tags: 'Launch · TV spot · OOH · Digital', intro: [
       'Launch of EconoMía, El Salvador’s first Life Centric card, designed around the personality of its new customers.',
       'The campaign speaks about two moments: what you enjoy today and what you achieve later. Today you pay for the gym, later you have one at home. We built it with bold, saturated photography and typography that puts both moments in dialogue.'] },
